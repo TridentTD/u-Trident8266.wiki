@@ -27,3 +27,6 @@
 * **นักพัฒนา Smart Farm/Smart Garden** - สำหรับประยุกต์ควบคุมการเกษตรอัจฉริยะ สวนอัจฉริยะ   
   ช่วยขยายระยะ wifi ในโรงเรือนไปได้เรื่อยๆ พร้อมๆกับสามารถควบคุมทาง IoT ได้ในตัว  
   ด้วยราคาที่เบาสบายลดต้นทุนต่อจุด เหมาะกับการใช้ในงานจริง  
+
+![Trident8266RT_smartfarm](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/smart_farm.jpg)  
+
