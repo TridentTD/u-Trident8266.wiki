@@ -9,4 +9,4 @@
 
 ### ตอนที่ 2 IP-Forward การเชื่อมโลกภายนอก ให้เข้าถึง อุปกรณ์ภายใน Trident8266RT
 * [2.1 IP Forward คืออะไร?](https://github.com/TridentTD/Trident8266RT/wiki/2.1-IP-Forward-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%3F)
-* [2.2 การสื่อสาร WiFi มาตรฐาน UDP IP และ TCP IP](https://github.com/TridentTD/Trident8266RT/wiki/2.2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B2%E0%B8%A3-WiFi-%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99-UDP-IP--%E0%B9%81%E0%B8%A5%E0%B8%B0-TCP-IP)
+* [2.2 การสื่อสาร WiFi มาตรฐาน UDP/IP และ TCP/IP](https://github.com/TridentTD/Trident8266RT/wiki/2.2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B2%E0%B8%A3-WiFi-%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99-UDP-IP--%E0%B9%81%E0%B8%A5%E0%B8%B0-TCP-IP)
