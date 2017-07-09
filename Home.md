@@ -14,7 +14,7 @@
 สามารถนำไปทำมอนิเตอร์ หรือ ใช้แอพบนมือถือ  
 ทำการ **สั่งการทางไกลด้วยเทคโนโลยี MQTT**  
 
-![Trident8266RT_paper01](master/docs/Trident8266RT_paper01.jpg)  
+![Trident8266RT_paper01](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/Trident8266RT_paper01.jpg)  
 
 ### เหมาะสำหรับ
 
@@ -39,17 +39,17 @@
 ให้ เชื่อมต่อ คอมพิวเตอร์หรือมือถือ เข้าสู่วงไวไฟของ `Trident8266RT` เสียก่อน  
 เข้าวงไวไฟด้วยรหัส **password คือ 11223344**  
 
-![Select_Trident8266RT_wifi](Select_Trident8266RT_wifi.jpg)  
+![Select_Trident8266RT_wifi](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/Select_Trident8266RT_wifi.jpg)  
 
 เมื่อเข้ามาในวงไวไฟ `Trident8266RT` แล้ว  
 ให้ เปิด Command Prompt ขึ้นมา  แล้วพิมพ์คำสั่ง `telnet 10.0.0.1 5559`   
 หากมือถือ ใช้  **แอพ JoiceSSH** ในการเชื่อมต่อ telnet  
 
-![telnet_trident8266rt](telnet_trident8266rt.jpg)  
+![telnet_trident8266rt](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/telnet_trident8266rt.jpg)  
 
 จะเข้ามาสู่ โหมด ตั้งค่า ดังนี้  
 
-![trident8266rt_setting_mode](trident8266rt_setting_mode.jpg)  
+![trident8266rt_setting_mode](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/trident8266rt_setting_mode.jpg)  
 
 กำหนดตั้งค่า ssid , password  ของ Internet WiFi หลัก   
 แล้วทำการบันทึกและรีสตาร์ท `Trident8266RT`  ด้วยคำสั่งดังนี้  
@@ -66,7 +66,7 @@
 อุปกรณ์ไวไฟอื่นๆ ที่มาเชื่อมต่อกับ วงไวไฟ `Trident8266RT` อีกทอดหนึ่ง  
 เช่น คอมพิวเตอร์ หรือ มือถือ หรือ ESP8266 อื่นๆ จะสามารถเข้าถึง Internet ได้ทันทีเช่นกัน  
 
-![config_ssid_password](config_ssid_password.jpg)  
+![config_ssid_password](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/config_ssid_password.jpg)  
 
 *[กดที่รูปเพื่อดูวิดีโอแสดงตัวอย่างวิธีตั้งค่า WiFi ]*  
 [![Watch the video](https://i.ytimg.com/vi/5QMnjxBjfh4/0.jpg)](https://youtu.be/5QMnjxBjfh4)  
@@ -106,7 +106,7 @@
 >
 > `restart` - สั่งให้ รีสตาร์ท Trident8266RT  
 
-![config_static_ip](config_static_ip.jpg)  
+![config_static_ip](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/config_static_ip.jpg)  
 
 *[กดที่รูปเพื่อดูวิดีโอแสดงตัวอย่างวิธีตั้งค่า IP แบบกำหนดเอง]*  
 [![Watch the video](https://i.ytimg.com/vi/O8dyKL4YgYg/0.jpg)](https://youtu.be/O8dyKL4YgYg)  
@@ -141,7 +141,7 @@ Access Point Mode คือ โหมดที่ `Trident8266RT` จะทำ�
 >
 > `restart` - สั่งให้ รีสตาร์ท Trident8266RT  
 
-![config_ap_ssid](config_ap_ssid.jpg)  
+![config_ap_ssid](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/config_ap_ssid.jpg)  
 
 หลังรีสตาร์ท `Trident8266RT` จะมีชื่อ Access Point SSID เปลี่ยนไปตามที่ตั้งค่าใหม่ไว้  
 ![Select_Trident8266RT_wifi2](Select_Trident8266RT_wifi2.jpg)  
@@ -170,7 +170,7 @@ Access Point Mode คือ โหมดที่ `Trident8266RT` จะทำ�
 จะไม่สามารถมองเห็นชื่อไวไฟของ `Trident8266RT` ได้  
 จะเห็น วงไวไฟที่ซ่อนอยู่ (Hidden Network)  
 ยกเว้น อุปกรณ์ที่รู้ชื่อวงไวไฟ และพาสเวิร์ดเท่านั้นจึงจะเข้าได้ตามปกติ  
-![Select_Trident8266RT_wifi_hidden](Select_Trident8266RT_wifi_hidden.jpg)  
+![Select_Trident8266RT_wifi_hidden](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/Select_Trident8266RT_wifi_hidden.jpg)  
 
 ## 1.5 ตั้งค่า ปิดโหมด Access Point ของ Trident8266RT
 
@@ -190,7 +190,7 @@ Access Point Mode คือ โหมดที่ `Trident8266RT` จะทำ�
 >
 > `restart` - สั่งให้ รีสตาร์ท Trident8266RT  
 
-![config_ap_on](config_ap_on.jpg)  
+![config_ap_on](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/config_ap_on.jpg)  
 
 ## ตอนที่ 2 IP-Forward การเชื่อมโลกภายนอก ให้เข้าถึง อุปกรณ์ภายใน Trident8266RT
 ## 2.1 IP-Forward คืออะไร?
@@ -211,7 +211,7 @@ Access Point Mode คือ โหมดที่ `Trident8266RT` จะทำ�
 และได้มีลูกข่ายเป็น NodeMCU เข้ามาเชื่อมต่อ  
 โดยมีการกำหนดให้มี IP คือ 10.0.0.5 และ Port 80 ได้เปิดทำหน้าที่เป็น WebServer  
 
-![02_ipforward](02_ipforward.jpg)  
+![02_ipforward](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/02_ipforward.jpg)  
 
 หาก คอมพิวเตอร์ หรือ มือถือ เชื่อมต่อ `Trident8266RT` ด้วย  
 คอมพิวเตอร์ หรือ มือถือ นั้นๆ ย่อมเข้าถึง WebServer บน NodeMCU  นี้ได้  
@@ -223,7 +223,7 @@ Access Point Mode คือ โหมดที่ `Trident8266RT` จะทำ�
 แล้ว คอมพิวเตอร์ มาเชื่อมต่อ แม่ข่ายหลัก Internet WiFi ด้วย  
 คอมพิวเตอร์ นี้จะไม่สามารถเข้าถึง WebServer บน NodeMCU นี้ได้โดยเด็ดขาด  
 
-![01_ipforward](01_ipforward.jpg)  
+![01_ipforward](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/01_ipforward.jpg)  
 
 แต่ด้วย เทคโนโลยี IP-Forward ที่มีใน `Trident8266RT`  
 เราสามารถกำหนด การจับคู่ IPและ Port ภายนอก เพื่อเชื่อมโยง กับ IP และ Port ภายในได้  
@@ -238,7 +238,7 @@ Access Point Mode คือ โหมดที่ `Trident8266RT` จะทำ�
 คือ  http://192.168.43.100:8888  แทน  
 เป็นต้น
 
-![03_ipforward](03_ipforward.jpg)
+![03_ipforward](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/03_ipforward.jpg)
 
 ESP8266 ที่ปกติพัฒนาด้วย ESP8266-SDK  
 ที่ออกมาจากทางบริษัท Espressif ผู้ผลิตชิพ ESP8266  โดยตรง  
