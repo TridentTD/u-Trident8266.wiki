@@ -16,3 +16,10 @@
 ### ตอนที่ 3 เปิดเปิดสวิทซ์ ทางไกล ด้วย MQTT  
 * [3.1 เทคโนโลยี MQTT คืออะไร?](https://github.com/TridentTD/Trident8266RT/wiki/3.1-%E0%B9%80%E0%B8%97%E0%B8%84%E0%B9%82%E0%B8%99%E0%B9%82%E0%B8%A5%E0%B8%A2%E0%B8%B5-MQTT-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%3F)
 * [3.2 ตัวอย่าง เปิดปิดไฟ Trident8266RT ทางไกลด้วยแอพ Android "MQTT Buddy"](https://github.com/TridentTD/Trident8266RT/wiki/3.2-%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%83%E0%B8%8A%E0%B9%89-%E0%B8%84%E0%B8%A7%E0%B8%9A%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%9F-Trident8266RT-%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%81%E0%B8%A5%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B9%81%E0%B8%AD%E0%B8%9E-Android-%22MQTT-Buddy%22)
+
+### ตอนที่ 4 Smart Farm/ Smart Garden  ด้วย Trident8266RT  
+* [4.1 ตั้งค่าโหมด Smart Farm ใน Trident8266RT]  
+* [4.2 MQTT Topic ที่ใช้ในโหมด Smart Farm ใน Trident8266RT]  
+* [4.3 ตัวอย่างการควบคุมปั๊มน้ำ ด้วย Trident8266RT]  
+* [4.4 ตัวอย่างการควบคุมโรงเรือนเพาะเห็ด ด้วย Trident8266RT]  
+* [4.5 ตัวอย่างการควบคุม ด้วย Trident8266RT]  
