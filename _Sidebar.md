@@ -26,7 +26,7 @@
 * [4.5 ตัวอย่างการควบคุม ด้วย Trident8266RT]  
 
 ### ตอนที่ 5 การพัฒนาอุปกรณ์ ESP8266 อื่นๆ เชื่อมต่อกับ Trident8266RT บน ArduinoIDE  
-* [5.1 ตัวอย่างโคด ESP8266 เพื่อเชื่อมต่อกับ Trident8266RT]  
+* [5.1 ตัวอย่างโคด ESP8266 สร้าง WebServer ที่ Port80 และเชื่อมต่อกับ Trident8266RT แบบกำหนดค่า IP 10.0.0.5](https://github.com/TridentTD/Trident8266RT/wiki/5.1-%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%82%E0%B8%84%E0%B8%94-ESP8266-%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-WebServer-%E0%B8%97%E0%B8%B5%E0%B9%88-Port80-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B1%E0%B8%9A-Trident8266RT-%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%81%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B2-IP-10.0.0.5)
 * [5.2 ตัวอย่างโคด ESP8266 เพื่อ broadcast ข้อมูลไปยัง ESP8266 อื่น]  
 * [5.3 ตัวอย่างโคด ESP8266 เพื่อ broadcast ข้อมูลไปยัง ESP8266 อื่น]  
 
