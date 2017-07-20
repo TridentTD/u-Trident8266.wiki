@@ -14,7 +14,7 @@
 สามารถนำไปพัฒนาทำมอนิเตอร์ หรือ พัฒนาแอพบนมือถือ  
 เพื่อทำการ **สั่งการทางไกลด้วยเทคโนโลยี MQTT**  
 
-![u-Trident8266_01](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/u-Trident8266_01.jpg)  
+![u-Trident8266_paper01](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/u-Trident8266_paper01.jpg)  
 
 ### เหมาะสำหรับ
 
