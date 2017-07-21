@@ -18,7 +18,7 @@
 
 **μ-Trident8266** จึงสามารถใช้เป็นทั้งอุปกรณ์ควบคุมในงาน IoT  
 ในขณะเดียวกันทำหน้าที่เป็น ไมโครเราเตอร์  
-ช่วยขยายระยะ Internet WiFi หลักออกไปได้  
+ช่วยขยายระยะ Internet WiFi หลักออกไปได้เรื่อยๆ  
 โดยไม่เปล่าประโยชน์ พร้อมๆกันในตัว 
 
 ![u-Trident8266_paper01](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/u-Trident8266_paper01.jpg)  
