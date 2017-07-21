@@ -17,8 +17,8 @@
 **ผ่านสั่งการควบคุมทางไกลด้วยเทคโนโลยี MQTT**  
 
 **μ-Trident8266** จึงสามารถใช้เป็นทั้งอุปกรณ์ควบคุมในงาน IoT  
-และ ทั้งข่วยขยายระยะ Internet WiFi หลักออกไปได้  
-โดยไม่เปล่าประโยชน์ พร้อมๆกันไปในตัว 
+และ ทั้งทำหน้าที่ขยายระยะ Internet WiFi หลักออกไปได้  
+โดยไม่เปล่าประโยชน์ ไปพร้อมๆกันในตัว 
 
 ![u-Trident8266_paper01](https://raw.githubusercontent.com/TridentTD/Trident8266RT/master/docs/u-Trident8266_paper01.jpg)  
 
