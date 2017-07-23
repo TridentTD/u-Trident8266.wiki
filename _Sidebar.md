@@ -7,7 +7,7 @@
 * [1.4 ตั้งค่า ซ่อน Access Point ของ μ-Trident8266](https://github.com/TridentTD/u-Trident8266/wiki/1.4-%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%84%E0%B9%88%E0%B8%B2-%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99-Access-Point-%E0%B8%82%E0%B8%AD%E0%B8%87-%CE%BC%E2%80%93Trident8266)
 * [1.5 ตั้งค่า ปิดโหมด Access Point ของ μ-Trident8266](https://github.com/TridentTD/u-Trident8266/wiki/1.5-%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%84%E0%B9%88%E0%B8%B2-%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%82%E0%B8%AB%E0%B8%A1%E0%B8%94-Access-Point-%E0%B8%82%E0%B8%AD%E0%B8%87-%CE%BC%E2%80%93Trident8266)
 * [1.6 แสดงสถานะ WiFi ของ μ-Trident8266](https://github.com/TridentTD/u-Trident8266/wiki/1.6-%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%B0-WiFi-%E0%B8%82%E0%B8%AD%E0%B8%87-%CE%BC%E2%80%93Trident8266)  
-
+* [1.7 วิธี รีเซ็ต WiFi ให้กลับสู่ค่าเริ่มต้น](https://github.com/TridentTD/u-Trident8266/wiki/1.7-%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5-%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%8B%E0%B9%87%E0%B8%95-WiFi-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99)
 ### ตอนที่ 2 IP-Forward การเชื่อมโลกภายนอก ให้เข้าถึง อุปกรณ์ภายใน μ-Trident8266
 * [2.1 IP Forward คืออะไร?](https://github.com/TridentTD/Trident8266RT/wiki/2.1-IP-Forward-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%3F)
 * [2.2 การสื่อสาร WiFi มาตรฐาน UDP/IP และ TCP/IP](https://github.com/TridentTD/Trident8266RT/wiki/2.2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AA%E0%B8%B2%E0%B8%A3-WiFi-%E0%B8%A1%E0%B8%B2%E0%B8%95%E0%B8%A3%E0%B8%90%E0%B8%B2%E0%B8%99-UDP--%E0%B9%81%E0%B8%A5%E0%B8%B0-TCP)
